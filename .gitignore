@@ -1,0 +1,29 @@
+# Generated builds and downloaded dependencies
+**/build/
+**/node_modules/
+**/.gradle/
+**/.externalNativeBuild/
+**/.cxx/
+**/.wrangler/
+**/__pycache__/
+*.py[cod]
+.codegraph/
+
+# Local firmware configuration and secure-build artifacts
+SmartHub_TFT_BLE/relay_config.h
+SmartHub_TFT_BLE/idf_secure/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+**/.dev.vars*
+**/local.properties
+
+# Machine-specific editor state
+.vscode/
+SmartHub_Apps/.idea/
+
+# Operating-system files and logs
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,16 @@
+name = "smarthub-relay"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[[durable_objects.bindings]]
+name = "VEHICLE"
+class_name = "VehicleRelay"
+
+# The free plan only supports SQLite-backed Durable Objects.
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["VehicleRelay"]
+
+# Secrets (never commit them):
+#   wrangler secret put DEVICE_TOKEN   (long random string, flashed to the ESP32)
+#   wrangler secret put APP_TOKEN      (long random string, stored on the phone)
