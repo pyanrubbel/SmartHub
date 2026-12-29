@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "codegraph": {
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp",
+        "--path",
+        "C:\\Users\\Admin\\Downloads\\SmartHub"
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
